@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="AgentHost DEV Backup is a private infrastructure backup and disaster recovery utility.">
+
+    <title>AgentHost DEV Backup</title>
+
+    <style>
+        :root {
+            color-scheme: dark;
+            --background: #0f172a;
+            --surface: #1e293b;
+            --border: #334155;
+            --text: #f1f5f9;
+            --muted: #94a3b8;
+            --accent: #38bdf8;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--background);
+            color: var(--text);
+            font-family: system-ui, -apple-system, sans-serif;
+            line-height: 1.7;
+        }
+
+        main {
+            max-width: 850px;
+            margin: 80px auto;
+            padding: 0 24px;
+        }
+
+        header {
+            padding-bottom: 32px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            letter-spacing: -0.04em;
+            line-height: 1.2;
+            margin: 12px 0;
+        }
+
+        h2 {
+            font-size: 1.25rem;
+            margin-top: 0;
+        }
+
+        .subtitle {
+            color: var(--muted);
+            font-size: 1.1rem;
+        }
+
+        .label {
+            color: var(--accent);
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+        }
+
+        section {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 28px;
+            margin-top: 24px;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 0.85rem;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+            margin-bottom: 16px;
+        }
+
+        @media (max-width: 600px) {
+            main {
+                margin: 32px auto;
+            }
+
+            h1 {
+                font-size: 2rem;
+            }
+
+            section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <header>
+            <div class="label">AgentHost Infrastructure</div>
+
+            <h1>AgentHost DEV Backup</h1>
+
+            <p class="subtitle">
+                Infrastructure backup and disaster recovery
+            </p>
+        </header>
+
+        <section>
+            <h2>About the application</h2>
+
+            <p>
+                AgentHost DEV Backup is a privately operated
+                infrastructure utility designed to support database
+                backup, integrity verification and disaster recovery
+                for the AgentHost development environment.
+            </p>
+
+            <p>
+                The application is intended exclusively for authorised
+                administrative use and is not offered as a public
+                service.
+            </p>
+        </section>
+
+        <section>
+            <h2>Application functionality</h2>
+
+            <ul>
+                <li>Database backup and recovery.</li>
+                <li>Encrypted off-host backup storage.</li>
+                <li>Cryptographic integrity verification.</li>
+                <li>Backup retention management.</li>
+                <li>Controlled disaster recovery procedures.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Google Drive integration</h2>
+
+            <p>
+                The application uses the Google Drive API to store,
+                retrieve and manage authorised backup files.
+            </p>
+
+            <p>
+                Access is restricted through the
+                <code>drive.file</code> OAuth scope.
+                The application does not request access to Gmail,
+                contacts, calendars or unrelated Google Drive files.
+            </p>
+        </section>
+
+        <section>
+            <h2>Security and privacy</h2>
+
+            <p>
+                The backup architecture is designed to encrypt database
+                content before transfer, protect authentication
+                credentials and maintain separate administrator-controlled
+                recovery keys.
+            </p>
+
+            <p>
+                Google user data is used exclusively for authorised
+                backup and recovery operations. It is not sold,
+                used for advertising or used to train artificial
+                intelligence models.
+            </p>
+
+            <p>
+                Further information is available in our
+                <a href="privacy.html">Privacy Policy</a>.
+            </p>
+        </section>
+
+        <footer>
+            <nav aria-label="Legal information">
+                <a href="index.html">Home</a>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Use</a>
+            </nav>
+
+            <p>
+                &copy; 2026 AgentHost. All rights reserved.
+            </p>
+
+            <p>
+                Private administrative infrastructure.
+                Not a public commercial service.
+            </p>
+        </footer>
+    </main>
+</body>
+</html>
